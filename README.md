@@ -11,6 +11,8 @@ Projeto prático da unidade curricular de **[nome da unidade curricular]**, do c
 
 ## Sobre o projeto
 
+
+
 Landing page de apresentação de um **drone agrícola fictício**, desenvolvido para auxiliar no monitoramento e na pulverização de lavouras.
 
 O objetivo da página é apresentar as principais características e benefícios do produto, além de incentivar o agricultor a agendar uma demonstração.
