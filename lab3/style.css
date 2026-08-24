@@ -1,0 +1,12 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+@media (min-width: 768px) {
+ .card-conteiner{
+    flex-direction: row;
+ }
+}   

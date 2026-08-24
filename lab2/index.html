@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries Exemplo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="conteiner">
+        <nav class="menu">
+            <ul>
+                <li><a href="1"></a></li>
+                <li><a href="2"></a></li>
+                <li><a href="3"></a></li>
+            </ul>
+        </nav>
+        <main class="conteudo">
+            <h1>Bem vindo!</h1>
+            <p>Este é um exemplo simples de uso de media queries</p>
+        </main>
+    </div>
+
+</body>
+</html>
+
+<!--
+Código em Emmet
+! -> Cria a base
+    .conteudo>(nav.menu>ul>(li>a[href="#"])*3)+main.conteudo>h1{Bem vindo!}+p{Este é um exemplo simples de uso de media queries} -> Insira dentro de body
+-->
